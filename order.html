@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order - Tiga Batu Coffeeshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Tiga Batu Coffeeshop">Tiga Batu</a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a href="index.html">Tentang Kami</a>
+      <a href="menu.html">Menu</a>
+      <a class="is-active" href="order.html">Order</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="section page-heading" aria-labelledby="order-title">
+      <p class="section-kicker">Order</p>
+      <h1 id="order-title">Checkout pesanan Tiga Batu</h1>
+      <p>Atur metode pengambilan, cek jarak dengan Google Maps, lalu pilih pembayaran transfer bank atau QRIS.</p>
+    </section>
+
+    <section class="section order-section">
+      <div class="order-layout">
+        <form class="order-form" id="orderForm">
+          <label>
+            Nama pemesan
+            <input type="text" id="customerName" placeholder="Contoh: Andi" required>
+          </label>
+
+          <label>
+            Nomor WhatsApp
+            <input type="tel" id="customerPhone" placeholder="Contoh: 081234567890" required>
+          </label>
+
+          <fieldset>
+            <legend>Metode pesanan</legend>
+            <label class="radio-option">
+              <input type="radio" name="deliveryMethod" value="pickup" checked>
+              Ambil di tempat
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="deliveryMethod" value="delivery">
+              Diantar
+            </label>
+          </fieldset>
+
+          <div class="delivery-field" id="deliveryField">
+            <label>
+              Alamat tujuan
+              <textarea id="addressInput" rows="3" placeholder="Tulis alamat lengkap untuk pengantaran"></textarea>
+            </label>
+
+            <div class="map-tools">
+              <iframe
+                title="Google Maps Tiga Batu Coffeeshop"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=coffee%20shop&output=embed">
+              </iframe>
+              <a class="button secondary" id="mapsLink" href="https://www.google.com/maps/search/?api=1&query=coffee%20shop" target="_blank" rel="noopener">Cek Jarak di Google Maps</a>
+            </div>
+
+            <label>
+              Jarak dari Google Maps (km)
+              <input type="number" id="distanceInput" min="1" max="30" step="0.1" value="1">
+            </label>
+          </div>
+
+          <fieldset>
+            <legend>Pembayaran</legend>
+            <label class="radio-option">
+              <input type="radio" name="paymentMethod" value="BRI" checked>
+              Transfer Bank BRI - 1234 5678 900
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="paymentMethod" value="BNI">
+              Transfer Bank BNI - 4455 6677 880
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="paymentMethod" value="SEABANK">
+              Transfer SeaBank - 7788 9900 112
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="paymentMethod" value="QRIS">
+              QRIS
+            </label>
+          </fieldset>
+
+          <div class="qris-box" id="qrisBox" aria-label="Kode QRIS pembayaran">
+            <div class="qris-code">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <p>Scan QRIS Tiga Batu Coffeeshop setelah total pesanan muncul.</p>
+          </div>
+
+          <label>
+            Catatan
+            <textarea id="orderNote" rows="4" placeholder="Contoh: less sugar, tanpa sedotan"></textarea>
+          </label>
+
+          <button class="button primary" type="submit">Buat Pesanan</button>
+        </form>
+
+        <aside class="cart-panel" aria-labelledby="cart-title">
+          <div class="cart-top">
+            <h2 id="cart-title">Ringkasan</h2>
+            <button class="text-button" id="clearCart" type="button">Kosongkan</button>
+          </div>
+
+          <ul class="cart-list" id="cartList">
+            <li class="empty-cart">Belum ada menu dipilih.</li>
+          </ul>
+
+          <a class="button secondary full-button" href="menu.html">Tambah Menu</a>
+
+          <dl class="summary-list">
+            <div>
+              <dt>Subtotal</dt>
+              <dd id="subtotalText">Rp0</dd>
+            </div>
+            <div>
+              <dt>Ongkir</dt>
+              <dd id="deliveryText">Rp0</dd>
+            </div>
+            <div class="total-row">
+              <dt>Total</dt>
+              <dd id="totalText">Rp0</dd>
+            </div>
+          </dl>
+
+          <p class="estimate" id="estimateText">Estimasi siap: 12 menit.</p>
+          <p class="order-message" id="orderMessage" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Tiga Batu Coffeeshop - Buka setiap hari, 08.00-22.00</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Tiga Batu Coffeeshop</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Tiga Batu Coffeeshop">Tiga Batu</a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a href="index.html">Tentang Kami</a>
+      <a class="is-active" href="menu.html">Menu</a>
+      <a href="order.html">Order</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="section page-heading" aria-labelledby="menu-title">
+      <p class="section-kicker">Menu</p>
+      <h1 id="menu-title">Pilih menu coffee atau non coffee</h1>
+      <p>Klik tombol pesan pada menu pilihanmu, item akan masuk ke keranjang dan kamu langsung diarahkan ke halaman order.</p>
+    </section>
+
+    <section class="section menu-section" aria-label="Daftar menu">
+      <div class="menu-tabs" role="tablist" aria-label="Kategori menu">
+        <button class="tab-button is-active" type="button" data-filter="coffee">Coffee</button>
+        <button class="tab-button" type="button" data-filter="non-coffee">Non Coffee</button>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1755284489365-e92c827ec43d?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Espresso dalam cangkir kecil">
+          <div class="menu-card-body">
+            <span class="tag">Coffee</span>
+            <h3>Espresso</h3>
+            <p>Shot pekat dengan crema halus dan aroma panggang bersih.</p>
+            <div class="menu-row">
+              <strong>Rp22.000</strong>
+              <button class="button small add-to-cart" data-name="Espresso" data-price="22000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1545271428-47057449c00c?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Cappuccino dengan latte art">
+          <div class="menu-card-body">
+            <span class="tag">Coffee</span>
+            <h3>Cappuccino</h3>
+            <p>Espresso, susu steamed, dan foam lembut dalam porsi seimbang.</p>
+            <div class="menu-row">
+              <strong>Rp32.000</strong>
+              <button class="button small add-to-cart" data-name="Cappuccino" data-price="32000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Iced latte dalam gelas bening">
+          <div class="menu-card-body">
+            <span class="tag">Coffee</span>
+            <h3>Iced Latte</h3>
+            <p>Kopi susu dingin dengan tekstur ringan dan rasa manis natural.</p>
+            <div class="menu-row">
+              <strong>Rp35.000</strong>
+              <button class="button small add-to-cart" data-name="Iced Latte" data-price="35000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Cold brew coffee dalam gelas">
+          <div class="menu-card-body">
+            <span class="tag">Coffee</span>
+            <h3>Cold Brew</h3>
+            <p>Kopi seduh dingin 12 jam dengan rasa halus dan aftertaste ringan.</p>
+            <div class="menu-row">
+              <strong>Rp38.000</strong>
+              <button class="button small add-to-cart" data-name="Cold Brew" data-price="38000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Manual brew coffee dituangkan">
+          <div class="menu-card-body">
+            <span class="tag">Coffee</span>
+            <h3>Manual Brew</h3>
+            <p>Filter coffee dari biji pilihan dengan karakter rasa bersih.</p>
+            <div class="menu-row">
+              <strong>Rp34.000</strong>
+              <button class="button small add-to-cart" data-name="Manual Brew" data-price="34000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Kopi susu dalam gelas">
+          <div class="menu-card-body">
+            <span class="tag">Coffee</span>
+            <h3>Kopi Susu Tiga Batu</h3>
+            <p>Signature kopi susu dengan gula aren dan body espresso tegas.</p>
+            <div class="menu-row">
+              <strong>Rp33.000</strong>
+              <button class="button small add-to-cart" data-name="Kopi Susu Tiga Batu" data-price="33000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Americano iced dalam gelas dengan es">
+          <div class="menu-card-body">
+            <span class="tag">Coffee</span>
+            <h3>Americano Iced</h3>
+            <p>Espresso dingin dengan air mineral dan es, ringan tapi tetap tegas.</p>
+            <div class="menu-row">
+              <strong>Rp28.000</strong>
+              <button class="button small add-to-cart" data-name="Americano Iced" data-price="28000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="non-coffee">
+          <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Matcha latte hijau dalam gelas">
+          <div class="menu-card-body">
+            <span class="tag alt">Non Coffee</span>
+            <h3>Matcha Latte</h3>
+            <p>Matcha creamy dengan susu segar dan rasa earthy yang lembut.</p>
+            <div class="menu-row">
+              <strong>Rp36.000</strong>
+              <button class="button small add-to-cart" data-name="Matcha Latte" data-price="36000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="non-coffee">
+          <img src="https://images.pexels.com/photos/9730380/pexels-photo-9730380.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Chocolate ice creamy dalam gelas">
+          <div class="menu-card-body">
+            <span class="tag alt">Non Coffee</span>
+            <h3>Chocolate Ice</h3>
+            <p>Cokelat dingin dengan rasa pekat, manis seimbang, dan creamy.</p>
+            <div class="menu-row">
+              <strong>Rp31.000</strong>
+              <button class="button small add-to-cart" data-name="Chocolate Ice" data-price="31000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="non-coffee">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Teh lemon dingin dalam gelas">
+          <div class="menu-card-body">
+            <span class="tag alt">Non Coffee</span>
+            <h3>Lemon Tea</h3>
+            <p>Teh segar dengan lemon, cocok untuk pilihan yang ringan.</p>
+            <div class="menu-row">
+              <strong>Rp25.000</strong>
+              <button class="button small add-to-cart" data-name="Lemon Tea" data-price="25000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="non-coffee">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&fm=jpg&q=70&w=900" alt="Minuman soda buah dalam gelas">
+          <div class="menu-card-body">
+            <span class="tag alt">Non Coffee</span>
+            <h3>Berry Sparkle</h3>
+            <p>Soda buah berry dengan rasa asam manis dan akhir yang segar.</p>
+            <div class="menu-row">
+              <strong>Rp29.000</strong>
+              <button class="button small add-to-cart" data-name="Berry Sparkle" data-price="29000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="non-coffee">
+          <img src="https://ik.imagekit.io/owz6vgodf/BEAT-AA2350RA-Foto_Unit.jpeg?tr=l-image%2Ci-wmv1-f.png%2Cl-end" alt="Honda BeAT karbu 2011">
+          <div class="menu-card-body">
+            <span class="tag alt">Non Coffee</span>
+            <h3>Beat Karbu</h3>
+            <p>Menu jokes rasa otomotif, tarikannya halus, karbunya nostalgia.</p>
+            <div class="menu-row">
+              <strong>Rp8.000.000</strong>
+              <button class="button small add-to-cart" data-name="Beat Karbu" data-price="8000000">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="non-coffee">
+          <img src="https://www.thenationalnews.com/resizer/v2/V5OSC3CDXGAPXTZN7TR7PQLNBQ.jpg?auth=e6f9e3412d0369a5d4666ab3e62181a2ef85f9451f99776eb51838dfd8ea1d5a&height=225&smart=true&width=400" alt="Tim PSG mengangkat trofi Liga Champions">
+          <div class="menu-card-body">
+            <span class="tag alt">Non Coffee</span>
+            <h3>Piala UCL</h3>
+            <p>Minuman lemon sparkle edisi final, cocok buat yang pesan sambil nobar.</p>
+            <div class="menu-row">
+              <strong>Harus Jago</strong>
+              <button class="button small add-to-cart" data-name="Piala UCL" data-price="0" data-price-label="Harus Jago">Pesan</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Tiga Batu Coffeeshop - Pilih menu, lalu checkout di halaman order.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
